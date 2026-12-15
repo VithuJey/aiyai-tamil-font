@@ -1,0 +1,45 @@
+FONTLOG for Aiyai
+=================
+
+This file gives the history of the Aiyai fonts and the changes
+made to them, as recommended by the SIL Open Font License.
+
+
+Basic font information
+----------------------
+
+Aiyai is a Tamil font family in five weights (Light, Regular,
+Medium, Bold, Black). It brings back the joined ai vowel sign (ை) used in
+Tamil print before the 1978 script reform, on all 18 Tamil consonants, on
+by default.
+
+It is a modified version of Korkai by Tamil Font Studio, Roja Muthiah
+Research Library (https://rmrl.in) and Onemai Foundation
+(https://onemai.net), released under the SIL Open Font License 1.1.
+Korkai is a Reserved Font Name, so the modified fonts use a new name.
+
+Korkai source: [PLACEHOLDER: link to the Korkai source files or release used]
+
+
+ChangeLog
+---------
+
+2026-12-15 (Vithushan Jeyasothy) Aiyai Version 1.003
+- Renamed the family from Korkai to Aiyai, as the Reserved
+  Font Name requires.
+- Added joined ai sign (ை) forms for all 18 Tamil consonants, on by default.
+- Set the ai sign as close to each consonant as in இளைஞர்.
+- Made the ai sign curl into the stroke on straight-line letters, matching
+  க, ச and ஞ.
+- Evened out the tail thickness and gave it a rounder bend.
+- Fixed three joins that looked wrong.
+- Kept ள's own shape in ளை.
+- Removed a thin spike on கை, சை and தை in the heavier weights.
+
+
+Acknowledgements
+----------------
+
+Thanks to Tamil Font Studio, Roja Muthiah Research Library and Onemai
+Foundation for designing Korkai and releasing it under the SIL Open Font
+License. The Korkai designers are listed in CONTRIBUTORS.txt.

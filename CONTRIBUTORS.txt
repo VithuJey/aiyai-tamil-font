@@ -1,0 +1,19 @@
+# This is the list of people who have contributed to this project,
+# and includes those not listed in AUTHORS.txt because they are not
+# copyright authors.
+#
+# Names should be added to this file as:
+# Name <email address>
+
+# Korkai designers (Tamil Font Studio), as listed in the font's designer field:
+Muthu Nedumaran
+Ranjith Roozo
+Prapanja Anandkumar
+Abirami Ramasamy
+Vignesh Sundaresan
+Krishnapriya C P
+Narendran K
+Sundar Ganesan
+
+# Aiyai modifications:
+Vithushan Jeyasothy
