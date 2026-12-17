@@ -1,42 +1,36 @@
 <p align="center">
-  <img src="documentation/images/logo.png" alt="Aiyai logo: the word ஐயை" width="160">
+  <img src="documentation/images/poster.jpg" alt="ஐயை (Aiyai) poster: the joined ai sign, today's separate ை next to the joined form, all 18 consonants, sample words, Thirukkural 688 and five weights" width="720">
 </p>
 
-# Aiyai (ஐயை)
+<h1 align="center">ஐயை · Aiyai</h1>
 
-1978-க்கு முந்தைய இணைந்த ஐகாரக் குறியுடன் கூடிய தமிழ் எழுத்துரு.
+<p align="center">
+  ஐகாரம் எழுத்தோடு இணைகிறது.<br>
+  A Tamil typeface where the ai sign (ை) joins the letter it belongs to.
+</p>
 
-Aiyai is an open-source Tamil font that brings back the joined
-ai vowel sign (ை) used in Tamil print before the 1978 script reform. The
-joined form is applied to all 18 Tamil consonants and is on by default, so
-ordinary Unicode Tamil text shows it with no extra settings.
+## பற்றி · About
 
-The font is a modified version of **Korkai** by Tamil Font Studio, Roja
-Muthiah Research Library and Onemai Foundation, released under the SIL Open
-Font License 1.1. Korkai's licence reserves its name, so this version is
-published under a new name.
+1978 எழுத்துச் சீர்திருத்தத்துக்கு முன், அச்சில் சில எழுத்துகளுடன் ஐகாரக்
+குறி இணைந்தே வந்தது. ஐயை அந்த இணைந்த வடிவத்தை 18 மெய்யெழுத்துகளுக்கும்
+தருகிறது. வழக்கமான ஒருங்குறித் தமிழில் தானாகவே தோன்றும்; தனி அமைப்பு
+எதுவும் வேண்டாம்.
 
-![Aiyai specimen: all 18 consonants with the joined ai sign, கை in five weights, and sample words](documentation/images/preview.png)
+Before the 1978 script reform, Tamil print joined the ai sign to some
+letters. Aiyai gives that joined form to all 18 consonants. It shows up on
+its own in ordinary Unicode Tamil text, with no special settings.
 
-## Weights
+Five weights: Light, Regular, Medium, Bold and Black.
 
-| Style   | File                          | Weight class |
-|---------|-------------------------------|--------------|
-| Light   | `Aiyai-Light.ttf`   | 100          |
-| Regular | `Aiyai-Regular.ttf` | 300          |
-| Medium  | `Aiyai-Medium.ttf`  | 500          |
-| Bold    | `Aiyai-Bold.ttf`    | 700          |
-| Black   | `Aiyai-Black.ttf`   | 900          |
+## நிறுவுதல் · Install
 
 Desktop fonts are in `fonts/ttf/`. Web fonts (WOFF2) are in `fonts/webfonts/`.
-
-## Install
 
 - **macOS:** open a `.ttf` file and choose *Install Font*.
 - **Windows:** right-click a `.ttf` file and choose *Install*.
 - **Linux:** copy the `.ttf` files to `~/.local/share/fonts/` and run `fc-cache -f`.
 
-## Use on the web
+## இணையத்தில் · Use on the web
 
 ```css
 @font-face {
@@ -52,25 +46,20 @@ body {
 }
 ```
 
-A simple specimen page is in `documentation/specimen.html`.
+## உரிமம் · License
 
-## What changed from Korkai
+விலையில்லா · கட்டற்ற எழுத்துரு.
 
-See [FONTLOG.txt](FONTLOG.txt).
+Free and open source under the SIL Open Font License, Version 1.1. See
+[OFL.txt](OFL.txt), which keeps Korkai's original copyright notices.
 
-## Roadmap
+Aiyai is a modified version of **Korkai** by Tamil Font Studio, Roja Muthiah
+Research Library and Onemai Foundation. Korkai's licence reserves its name,
+so this version has a new name. See [FONTLOG.txt](FONTLOG.txt) for what
+changed.
 
-- Prepare the font for a Google Fonts submission.
-- Explore further historical vowel-sign forms.
-
-## License
-
-This font is licensed under the SIL Open Font License, Version 1.1. See
-[OFL.txt](OFL.txt). The original copyright notices of Korkai are kept in
-that file.
-
-## Credits
+## நன்றி · Credits
 
 - Original design (Korkai): Tamil Font Studio, Roja Muthiah Research Library
   and Onemai Foundation. See [AUTHORS.txt](AUTHORS.txt).
-- Joined ai sign modifications: Vithushan Jeyasothy.
+- Joined ai sign: Vithushan Jeyasothy.
