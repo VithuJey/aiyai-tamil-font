@@ -48,7 +48,7 @@ body {
 
 ## உரிமம் · License
 
-விலையில்லா · கட்டற்ற எழுத்துரு.
+விலையில்லா · திறவூற்று வார்ப்பு.
 
 Free and open source under the SIL Open Font License, Version 1.1. See
 [OFL.txt](OFL.txt), which keeps Korkai's original copyright notices.
